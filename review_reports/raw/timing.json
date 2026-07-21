@@ -1,0 +1,11 @@
+{
+    "status": "PASS",
+    "stages": {
+        "Baguette Detection and Measurement": {
+            "seconds": 0.553
+        }
+    },
+    "summary": {
+        "total_seconds": 0.553
+    }
+}

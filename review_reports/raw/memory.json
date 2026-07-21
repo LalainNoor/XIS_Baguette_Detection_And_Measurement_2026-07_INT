@@ -1,0 +1,9 @@
+{
+    "sample_count": 1,
+    "rss_start_mb": 40.21,
+    "rss_end_mb": 40.21,
+    "rss_peak_mb": 40.21,
+    "rss_average_mb": 40.21,
+    "python_heap_current_mb": 0.01,
+    "python_heap_peak_mb": 0.15
+}

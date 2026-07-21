@@ -1,0 +1,20 @@
+{
+    "status": "PASS",
+    "directories": {
+        "data/output": {
+            "before_mb": 17.49,
+            "after_mb": 17.49,
+            "growth_mb": 0.0
+        },
+        "data/debug": {
+            "before_mb": 6.53,
+            "after_mb": 6.53,
+            "growth_mb": 0.0
+        }
+    },
+    "summary": {
+        "before_mb": 24.01,
+        "after_mb": 24.01,
+        "growth_mb": 0.0
+    }
+}

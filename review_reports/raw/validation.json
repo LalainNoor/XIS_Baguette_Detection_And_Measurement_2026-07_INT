@@ -1,0 +1,22 @@
+{
+    "status": "PASS",
+    "summary": {
+        "expected_outputs": 2,
+        "validated_outputs": 2,
+        "missing_outputs": 0
+    },
+    "outputs": {
+        "data/output": {
+            "exists": true,
+            "status": "PASS",
+            "file_count": 4,
+            "path": "E:\\XIS_Baguette_Detection_And_Measurement_2026-07_INT\\data\\output"
+        },
+        "data/debug": {
+            "exists": true,
+            "status": "PASS",
+            "file_count": 16,
+            "path": "E:\\XIS_Baguette_Detection_And_Measurement_2026-07_INT\\data\\debug"
+        }
+    }
+}
