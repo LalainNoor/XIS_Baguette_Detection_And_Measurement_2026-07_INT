@@ -6,12 +6,15 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
-INPUT_DIR = PROJECT_ROOT / "input" / "images"
+INPUT_DIR = PROJECT_ROOT / "data" / "input"
 
-OUTPUT_DIR = PROJECT_ROOT / "output"
+OUTPUT_DIR = PROJECT_ROOT / "data" / "output"
+
 MASK_DIR = OUTPUT_DIR / "masks"
+
 VISUALIZATION_DIR = OUTPUT_DIR / "visualization"
-DEBUG_DIR = OUTPUT_DIR / "debug"
+
+DEBUG_DIR = PROJECT_ROOT / "data" / "debug"
 
 # =============================================================================
 # IMAGE PROCESSING

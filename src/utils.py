@@ -120,14 +120,15 @@ def apply_morphology(binary):
 # CONNECTED COMPONENT FILTERING
 # =============================================================================
 
-def filter_connected_components(binary):
+def filter_connected_components(binary, debug=True):
     """
     Remove small connected components.
     """
 
     num_labels, labels, stats, _ = cv2.connectedComponentsWithStats(binary)
 
-    print(f"\nConnected Components Found: {num_labels - 1}")
+    if debug:
+        print(f"\nConnected Components Found: {num_labels - 1}")
 
     output = np.zeros_like(binary)
 
@@ -144,8 +145,9 @@ def filter_connected_components(binary):
         else:
             removed += 1
 
-    print(f"Components kept   : {kept}")
-    print(f"Components removed: {removed}")
+    if debug:
+        print(f"Components kept   : {kept}")
+        print(f"Components removed: {removed}")
 
     return output
 
@@ -154,7 +156,7 @@ def filter_connected_components(binary):
 # CONTOUR FILTERING
 # =============================================================================
 
-def filter_contours(binary):
+def filter_contours(binary, debug=True):
     """
     Keep only contours satisfying shape constraints and
     compute measurements for each detected baguette.
@@ -166,7 +168,8 @@ def filter_contours(binary):
         cv2.CHAIN_APPROX_NONE,
     )
 
-    print(f"\nContours found: {len(contours)}")
+    if debug:
+        print(f"\nContours found: {len(contours)}")
 
     mask = np.zeros_like(binary)
     kept_objects = []
@@ -257,6 +260,7 @@ def filter_contours(binary):
         }
     )
 
+    if debug:
         print(
             f"Contour {i}: "
             f"L={length_mm:.1f}mm "
@@ -264,13 +268,14 @@ def filter_contours(binary):
             f"Area={area:.1f} "
             f"Solidity={solidity:.3f} "
             f"-> KEPT"
-        )
+        )    
 
-    print("\n==============================")
-    print(f"Contours found : {len(contours)}")
-    print(f"Contours kept  : {len(kept_objects)}")
-    print("==============================\n")
-
+    if debug:
+        print("\n==============================")
+        print(f"Contours found : {len(contours)}")
+        print(f"Contours kept  : {len(kept_objects)}")
+        print("==============================\n")
+    
     return mask, kept_objects
 
 # =============================================================================

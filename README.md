@@ -21,6 +21,8 @@ The pipeline is designed to process conveyor images containing multiple baguette
 - Length and width estimation
 - Object indexing
 - Inspection visualization
+- Image processing support
+- Video processing support
 - Summary statistics generation
 
 ---
@@ -53,6 +55,7 @@ XIS_Baguette_Mask_Generation_2026-07_INT/
 ├── src/
 │   ├── config.py
 │   ├── generate_masks.py
+│   ├── process_video.py
 │   └── utils.py
 │
 ├── requirements.txt
@@ -101,30 +104,45 @@ pip install -r requirements.txt
 
 ## Usage
 
+### Image Processing
+
 Place the input images inside
 
-```
+```text
 data/input/
 ```
 
-Run the pipeline
+Run
 
 ```bash
 python src/generate_masks.py
 ```
 
-Generated results will be saved in
+### Video Processing
 
+Place the input video inside
+
+```text
+data/input/
 ```
+
+Run
+
+```bash
+python src/process_video.py
+```
+
+Generated outputs will be saved in
+
+```text
 data/output/
 ```
 
-Debug images (if enabled) will be stored in
+Debug images (for image processing) will be stored in
 
-```
+```text
 data/debug/
 ```
-
 ---
 
 ## Measurement
@@ -194,9 +212,21 @@ For every processed image, the pipeline generates:
 
 ---
 
+## Processed Video
+
+The processed demonstration video is available at the following Google Drive link:
+https://drive.google.com/drive/folders/1gYDdpW-io3GZhSz7Y-XVBGe3X_23m0vQ?usp=sharing
+**Google Drive:**  
+
+
+> **Note:** The processed video is approximately **506 MB**, therefore it is hosted on Google Drive instead of being included directly in the repository.
+
+---
+
 ## Future Improvements
 
-- Real-time video support
+- Real-time webcam support
+- RTSP/IP camera support
 - Conveyor speed estimation
 - Quality classification
 - Defect detection
