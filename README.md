@@ -215,8 +215,9 @@ For every processed image, the pipeline generates:
 ## Processed Video
 
 The processed demonstration video is available at the following Google Drive link:
-https://drive.google.com/drive/folders/1gYDdpW-io3GZhSz7Y-XVBGe3X_23m0vQ?usp=sharing
 **Google Drive:**  
+https://drive.google.com/drive/folders/1gYDdpW-io3GZhSz7Y-XVBGe3X_23m0vQ?usp=sharing
+
 
 
 > **Note:** The processed video is approximately **506 MB**, therefore it is hosted on Google Drive instead of being included directly in the repository.
